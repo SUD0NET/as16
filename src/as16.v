@@ -1,3 +1,11 @@
+// AS16: A 16-bit RISC CPU inspired by the OPC5 ISA.
+// Original OPC5 ISA: Copyright (C) 2017 Richard Evans (revaldinho)
+// AS16 ASIC implementation & modifications: Copyright (C) 2026 Adnan Saad (SUD0NET)
+//
+// This program is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
 module as16(
     input  [15:0] datain,
     output [15:0] dataout,
