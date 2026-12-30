@@ -1,8 +1,7 @@
 <img width="316.75" height="204" alt="AS16 Microprocessor Die" src="https://github.com/user-attachments/assets/496660c7-0fe1-4d7c-b52c-fd66cb517496" />
 
 # AS16: A 16-bit RISC CPU
----
-The **AS16** is a custom 16-bit RISC processor implemented in Verilog for the [wafer.space](https://wafer.space) GF180MCU Run 2 shuttle. It features hardware predication, a 16-entry general register file, and a 6-state FSM controller.
+The **AS16** is a custom 16-bit RISC processor implemented in Verilog for the [wafer.space](https://wafer.space) GF180MCU Run 2 shuttle. It features hardware predication, a 16-entry general register file, and a 6-state FSM controller. It is inspired by @revaldinho's One Page CPU (OPC) project, specifically the OPC5 ISA.
 
 ---
 ## Hardware Interface
